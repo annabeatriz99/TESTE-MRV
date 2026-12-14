@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+TestResults/
+emails/
+
+node_modules/
+dist/
+*.log
+.DS_Store
